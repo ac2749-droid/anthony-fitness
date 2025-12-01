@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anthony Fitness | Personal Training</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- JS -->
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <div class="logo">Anthony<span>Fitness</span></div>
+      <div class="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#home" class="nav-link">Programs</a>
+        <a href="#nutrition" class="nav-link">Nutrition</a>
+        <a href="#calculators" class="nav-link">Calculators</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#about" class="nav-link">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>Transform Your Body.<br>Transform Your Life.</h1>
+        <p>Custom workouts, simple nutrition, and real results — built around your schedule.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="hero-btn primary">Start Training</a>
+          <a href="#home" class="hero-btn ghost">View Programs</a>
+        </div>
+      </div>
+
+      <!-- Scroll-down arrow -->
+      <a href="#home" class="scroll-down" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- PROGRAMS / FEATURES SECTION -->
+    <section id="home" class="route section">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>Programs Built Around You</h2>
+          <p>If you’re serious about changing your body but don’t want complicated routines, you’re in the right place.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Lose Fat</h3>
+            <p>Simple, efficient workouts that burn calories, preserve muscle, and fit into a busy schedule.</p>
+          </article>
+
+          <article class="card">
+            <h3>Build Muscle</h3>
+            <p>Progressive strength training plans focused on the big lifts to make you stronger and more confident.</p>
+          </article>
+
+          <article class="card">
+            <h3>Beginner Friendly</h3>
+            <p>New to the gym? I’ll walk you through form, machines, and realistic starting weights step by step.</p>
+          </article>
+
+          <article class="card">
+            <h3>Custom Coaching</h3>
+            <p>Personalized programs based on your goals, equipment, and schedule — updated as you progress.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINI ABOUT PREVIEW -->
+    <section class="section alt">
+      <div class="section-inner about-preview">
+        <div>
+          <h2>Train With Someone Who Actually Lifts</h2>
+          <p>
+            I’m Anthony Chahla, and I’ve spent the last few years training consistently,
+            learning how to balance heavy lifting, cardio, and real-life responsibilities.
+            My goal is to give you clear, no-BS guidance so you don’t waste time doing random workouts.
+          </p>
+          <p>
+            Every plan is realistic, sustainable, and built around your lifestyle — not the other way around.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUTRITION SECTION -->
+    <section id="nutrition" class="route section">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>Simple Nutrition That Actually Works</h2>
+          <p>No fad diets. No starving. Just clear, simple structure you can follow long-term.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Calorie Awareness</h3>
+            <p>Learn how much you should eat for fat loss, maintenance, or muscle gain — without obsessing over every gram.</p>
+          </article>
+
+          <article class="card">
+            <h3>Protein First</h3>
+            <p>Easy guidelines to hit your daily protein target so you stay full and support muscle growth.</p>
+          </article>
+
+          <article class="card">
+            <h3>Flexible Meals</h3>
+            <p>Ideas for meals and snacks that fit your culture, preferences, and budget.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🔢 CALCULATORS SECTION: BMI + CALORIES -->
+    <section id="calculators" class="route section alt">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>Calculators</h2>
+          <p>Use accurate formulas with your choice of units to estimate BMI and daily calorie needs.</p>
+        </header>
+
+        <!-- BMI CALCULATOR -->
+        <div class="calculator-card">
+          <h3>BMI Calculator</h3>
+          <p class="calculator-subtext">Standard BMI formula using kg/m², with flexible unit input.</p>
+
+          <form id="bmi-form">
+            <!-- Weight -->
+            <div class="field-row">
+              <label for="weight">Weight</label>
+              <div class="field-inline">
+                <input type="number" id="weight" min="0" step="0.1" required />
+                <select id="weight-unit">
+                  <option value="kg">kg</option>
+                  <option value="lb">lb</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Height (metric) -->
+            <div class="field-row">
+              <label for="height-cm">Height in centimeters (optional)</label>
+              <input type="number" id="height-cm" min="0" step="0.1" placeholder="e.g. 175" />
+            </div>
+
+            <div class="field-divider">
+              <span>or</span>
+            </div>
+
+            <!-- Height (imperial) -->
+            <div class="field-row">
+              <label>Height in feet and inches (optional)</label>
+              <div class="field-inline">
+                <input type="number" id="height-ft" min="0" step="1" placeholder="ft" />
+                <input type="number" id="height-in" min="0" step="0.1" placeholder="in" />
+              </div>
+            </div>
+
+            <p class="field-note">
+              You can either fill in <strong>height in cm</strong> or <strong>height in ft + in</strong>.
+              If both are filled, the calculator will use centimeters.
+            </p>
+
+            <button type="submit" class="hero-btn primary bmi-btn">Calculate BMI</button>
+          </form>
+
+          <div id="bmi-output" class="bmi-output">
+            <p id="bmi-result"></p>
+            <p id="bmi-meaning"></p>
+          </div>
+        </div>
+
+        <!-- CALORIE / TDEE CALCULATOR -->
+        <div class="calculator-card">
+          <h3>Daily Calorie Needs (TDEE)</h3>
+          <p class="calculator-subtext">
+            Uses the Mifflin–St Jeor equation for BMR and multiplies by your activity level to estimate maintenance calories.
+          </p>
+
+          <form id="calorie-form">
+            <!-- Sex -->
+            <div class="field-row">
+              <label>Sex</label>
+              <div class="field-inline">
+                <label class="inline-radio">
+                  <input type="radio" name="sex" value="male" checked />
+                  <span>Male</span>
+                </label>
+                <label class="inline-radio">
+                  <input type="radio" name="sex" value="female" />
+                  <span>Female</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Age -->
+            <div class="field-row">
+              <label for="age">Age</label>
+              <input type="number" id="age" min="10" max="100" step="1" required />
+            </div>
+
+            <!-- Weight -->
+            <div class="field-row">
+              <label for="cal-weight">Weight</label>
+              <div class="field-inline">
+                <input type="number" id="cal-weight" min="0" step="0.1" required />
+                <select id="cal-weight-unit">
+                  <option value="kg">kg</option>
+                  <option value="lb">lb</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Height (metric) -->
+            <div class="field-row">
+              <label for="cal-height-cm">Height in centimeters (optional)</label>
+              <input type="number" id="cal-height-cm" min="0" step="0.1" placeholder="e.g. 175" />
+            </div>
+
+            <div class="field-divider">
+              <span>or</span>
+            </div>
+
+            <!-- Height (imperial) -->
+            <div class="field-row">
+              <label>Height in feet and inches (optional)</label>
+              <div class="field-inline">
+                <input type="number" id="cal-height-ft" min="0" step="1" placeholder="ft" />
+                <input type="number" id="cal-height-in" min="0" step="0.1" placeholder="in" />
+              </div>
+            </div>
+
+            <p class="field-note">
+              Again, you can use either centimeters or feet + inches. If both are filled, centimeters are used.
+            </p>
+
+            <!-- Activity level -->
+            <div class="field-row">
+              <label for="activity">Activity level</label>
+              <select id="activity" required>
+                <option value="1.2">Sedentary (little or no exercise)</option>
+                <option value="1.375">Lightly active (1–3 days/week)</option>
+                <option value="1.55">Moderately active (3–5 days/week)</option>
+                <option value="1.725">Very active (6–7 days/week)</option>
+                <option value="1.9">Extra active (hard training or physical job)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="hero-btn primary bmi-btn">Calculate Calories</button>
+          </form>
+
+          <div id="calorie-output" class="bmi-output">
+            <p id="calorie-result"></p>
+            <p id="calorie-meaning"></p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS / SOCIAL PROOF -->
+    <section class="section">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>Real Progress, Real People</h2>
+          <p>Here’s what training consistently and following a simple plan can do.</p>
+        </header>
+
+        <div class="cards-grid testimonials">
+          <article class="card">
+            <p class="quote">“I stopped hopping between random workouts and finally saw my strength go up every week.”</p>
+            <p class="name">— Ace Francis</p>
+          </article>
+
+          <article class="card">
+            <p class="quote">“I lost fat, gained confidence in the gym, and didn’t have to give up my favorite foods.”</p>
+            <p class="name">— Alissar Chahla</p>
+          </article>
+
+          <article class="card">
+            <p class="quote">“The plan was simple, clear, and easy to follow even with a busy schedule.”</p>
+            <p class="name">— Joseph Patrick</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+   <section id="contact" class="route section alt">
+  <div class="section-inner">
+    <header class="section-header">
+      <h2>Contact Me</h2>
+      <p>Reach out anytime — I respond quickly.</p>
+    </header>
+
+    <div class="contact-info-box">
+      <div class="contact-item">
+        <h3>Email</h3>
+        <a href="mailto:chahlaanthony@gmail.com">chahlaanthony@gmail.com</a>
+      </div>
+
+      <div class="contact-item">
+        <h3>Phone</h3>
+        <a href="tel:9739794634">973-979-4634</a>
+      </div>
+
+      <div class="contact-item">
+        <h3>Instagram</h3>
+        <a href="https://www.instagram.com/chahlaanthony?igsh=MWQ2cWtkNzNsOGpxeQ==" target="_blank">
+          @chahlaanthony
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="route section">
+      <div class="section-inner">
+        <header class="section-header">
+          <h2>About Me</h2>
+        </header>
+        <p>
+          I’m Anthony Chahla, a personal trainer and fitness enthusiast who focuses on practical,
+          sustainable progress. I don’t believe in quick fixes or extreme programs. Instead,
+          I help you build habits you can keep for years — with workouts that make sense,
+          nutrition that fits your life, and honest support along the way.
+        </p>
+        <p>
+          Whether you’ve never touched a barbell or you’ve been lifting for a while and feel stuck,
+          I’ll meet you where you are and help you move forward step-by-step.
+        </p>
+      </div>
+    </section>
+
+    <!-- CALL-TO-ACTION BANNER -->
+    <section class="section cta">
+      <div class="section-inner">
+        <h2>Ready to Stop Guessing in the Gym?</h2>
+        <p>Let’s build a simple, effective plan that gets you closer to your goals every week.</p>
+        <a href="#contact" class="hero-btn primary">Get Started</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <small>© <span id="year"></span> Anthony Fitness. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>
